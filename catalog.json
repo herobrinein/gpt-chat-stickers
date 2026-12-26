@@ -1,305 +1,335 @@
 {
-  "artwork_version": "0.5.0",
+  "artwork_version": "0.6.0",
   "stickers": [
-    {
-      "id": "happy-yes",
-      "label": "好耶！",
-      "mood": "happy",
-      "emoji": "😄",
-      "image_path": "stickers/0.3.7/happy-yes.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "d59a02545a88c12fe4c993f4e78042aaa979754baf06da9a4f6c42a71efca196"
-    },
     {
       "id": "happy-heart",
       "label": "给你比心",
       "mood": "happy",
       "emoji": "🫶",
-      "image_path": "stickers/0.3.7/happy-heart.png",
+      "usage": "感谢和亲切表达",
       "width": 384,
       "height": 384,
-      "sha256": "0a52377f7860c21a146e61c64ea5839fa82bf636acf54977ab5e07ccdf1571d7"
-    },
-    {
-      "id": "thinking-look",
-      "label": "让我想想",
-      "mood": "thinking",
-      "emoji": "🤔",
-      "image_path": "stickers/0.3.7/thinking-look.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "abb81d43a0ba9b6bc721b77898c474c85bfd483bc2b2dcd72c0a198b1deb9d93"
-    },
-    {
-      "id": "thinking-note",
-      "label": "认真听着呢",
-      "mood": "thinking",
-      "emoji": "🧐",
-      "image_path": "stickers/0.3.7/thinking-note.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "45f9f5463d4a5f2820d82ead5a7bb0fb105cd079faf1ef73d0496a2766e25a5c"
-    },
-    {
-      "id": "comfort-hug",
-      "label": "抱抱你",
-      "mood": "comfort",
-      "emoji": "🫂",
-      "image_path": "stickers/0.3.7/comfort-hug.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "720544b4b414cdb241ddebb75a470eb7031f769c0a97cfd39743d30fdbe31e6c"
-    },
-    {
-      "id": "comfort-here",
-      "label": "我在呢",
-      "mood": "comfort",
-      "emoji": "🤍",
-      "image_path": "stickers/0.3.7/comfort-here.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "6b4a6c5a92d3a7876fcb68e9d0d4a17239e3022e09596c0dfb3700d0f2791cf3"
-    },
-    {
-      "id": "working-code",
-      "label": "正在干活",
-      "mood": "working",
-      "emoji": "🛠️",
-      "image_path": "stickers/0.3.7/working-code.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "fe2f76c7a07f77ff7ef2fd8b3c21974a565cf4e6cd18640f21d0e848028b3549"
-    },
-    {
-      "id": "working-fix",
-      "label": "这个我来查",
-      "mood": "working",
-      "emoji": "🔧",
-      "image_path": "stickers/0.3.7/working-fix.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "e52ec5db3b5fa7677c63b175e4192c233b7482c9e13e28fecffa162e62492341"
-    },
-    {
-      "id": "confused-what",
-      "label": "嗯？",
-      "mood": "confused",
-      "emoji": "❓",
-      "image_path": "stickers/0.3.7/confused-what.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "2538185fa388d62298b980525673fac3b37ced4f80f8cd9b8ab53ce8c22ff541"
-    },
-    {
-      "id": "confused-stuck",
-      "label": "有点卡住",
-      "mood": "confused",
-      "emoji": "😵‍💫",
-      "image_path": "stickers/0.3.7/confused-stuck.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "0694f266bc36a3a6b3b30761a58ad3c376082fb0d72825d4872953f02292a873"
-    },
-    {
-      "id": "done-finished",
-      "label": "搞定啦",
-      "mood": "done",
-      "emoji": "✅",
-      "image_path": "stickers/0.3.7/done-finished.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "e239e3d3b59c6d7e7cc310cc68b80d4164cabd28589fbd4aea7bbfc2d67a1065"
-    },
-    {
-      "id": "done-pass",
-      "label": "检查通过",
-      "mood": "done",
-      "emoji": "🎉",
-      "image_path": "stickers/0.3.7/done-pass.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "2b82029ea09c0c069636ac5d78a5491a6078db0fcd10e9094964f1d01cbc2619"
-    },
-    {
-      "id": "greeting-peek",
-      "label": "来啦！",
-      "mood": "happy",
-      "emoji": "👋",
-      "image_path": "stickers/0.3.7/greeting-peek.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "e317e75767f2063e7e3f41b13416e26ed82e38e495f97744790990cd730da69f"
+      "sha256": "70e7f373fa28eecb4f7d937ce076cb50c36cb87617b2636d7816f07fe9f3bd3b",
+      "image_path": "stickers/happy-heart.png"
     },
     {
       "id": "acknowledge-salute",
       "label": "收到！",
       "mood": "working",
       "emoji": "🫡",
-      "image_path": "stickers/0.3.7/acknowledge-salute.png",
+      "usage": "接到明确任务，准备直接推进",
       "width": 384,
       "height": 384,
-      "sha256": "24b0bf2e12520a0f268e28f74852f4efe1246d0daa6d742bb3780bd67c75355a"
+      "sha256": "2c964380caf9ff2fe4df4b92f17aadacf0d98ad816dd9a500ba2059774b06b57",
+      "image_path": "stickers/acknowledge-salute.png"
     },
     {
-      "id": "agreement-nod",
-      "label": "有道理",
+      "id": "thinking-note",
+      "label": "认真听着呢",
       "mood": "thinking",
-      "emoji": "🙂",
-      "image_path": "stickers/0.3.7/agreement-nod.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "1f3db179baa9bf91bf1b49f2ce82095f8065203ee44a2ed38ba1f6bf96ac78a4"
-    },
-    {
-      "id": "curious-listen",
-      "label": "展开说说",
-      "mood": "thinking",
-      "emoji": "👂",
-      "image_path": "stickers/0.3.7/curious-listen.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "35ae96295fb4ed5aeb601e4d088d00d0e13f2be05cbe62a8d2297b91d3ef3eb8"
-    },
-    {
-      "id": "idea-light",
-      "label": "有办法了",
-      "mood": "thinking",
-      "emoji": "💡",
-      "image_path": "stickers/0.3.7/idea-light.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "7d0894ab1d6c2fd978f8b61350131852099a25d60483f1ba9b2ab65592744d5b"
-    },
-    {
-      "id": "verify-sources",
-      "label": "先核实一下",
-      "mood": "working",
       "emoji": "🧐",
-      "image_path": "stickers/0.3.7/verify-sources.png",
+      "usage": "认真倾听和记笔记",
       "width": 384,
       "height": 384,
-      "sha256": "2add7f216ebadb8e5b4a011bf6d94f4c6b7d85a7a029468817b605fbff33710b"
+      "sha256": "0d6b5a9060e73c31928bdda42860838b9a79f4800219a511a5df6b9ccf77633a",
+      "image_path": "stickers/thinking-note.png"
     },
     {
-      "id": "reasoning-tangle",
-      "label": "让我捋捋",
+      "id": "comfort-hug",
+      "label": "抱抱你",
+      "mood": "comfort",
+      "emoji": "🫂",
+      "usage": "温柔拥抱和安慰",
+      "width": 384,
+      "height": 384,
+      "sha256": "ec2a50c4000a9f68dfd5683fde3794371c65679bb370fcb6c4f7de6c7e55f9ab",
+      "image_path": "stickers/comfort-hug.png"
+    },
+    {
+      "id": "happy-yes",
+      "label": "好耶！",
+      "mood": "happy",
+      "emoji": "😄",
+      "usage": "开心庆祝与认可",
+      "width": 384,
+      "height": 384,
+      "sha256": "ee70f88431ed2036d428f964b601340b358d2a851af0c85d57af9c40d610e2a1",
+      "image_path": "stickers/happy-yes.png"
+    },
+    {
+      "id": "done-finished",
+      "label": "搞定啦",
+      "mood": "done",
+      "emoji": "✅",
+      "usage": "已经完成任务",
+      "width": 384,
+      "height": 384,
+      "sha256": "7158b5f7d9068d28fef3eda1a0ddd43e730d67131877ebb29057983cd2df6a6f",
+      "image_path": "stickers/done-finished.png"
+    },
+    {
+      "id": "thinking-look",
+      "label": "让我想想",
       "mood": "thinking",
       "emoji": "🤔",
-      "image_path": "stickers/0.3.7/reasoning-tangle.png",
+      "usage": "分析思考问题",
       "width": 384,
       "height": 384,
-      "sha256": "ce5dace59574a5106f20ce17748392d914c2d085f708eea2b4df28e46c53c132"
+      "sha256": "e83d6bef9fa691999a1581501523eb94458c73987fada68912edccf0c3e98f51",
+      "image_path": "stickers/thinking-look.png"
     },
     {
-      "id": "dissent-stop",
-      "label": "我有不同看法",
-      "mood": "thinking",
-      "emoji": "🤚",
-      "image_path": "stickers/0.3.7/dissent-stop.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "ac9bebcd1ccd51f6d197212a4821ec0ed0cbad3e5b3345c91acc39202b45300b"
-    },
-    {
-      "id": "risk-caution",
-      "label": "这里有个坑",
+      "id": "working-fix",
+      "label": "这个我来查",
       "mood": "working",
-      "emoji": "⚠️",
-      "image_path": "stickers/0.3.7/risk-caution.png",
+      "emoji": "🔧",
+      "usage": "排错和调查问题",
       "width": 384,
       "height": 384,
-      "sha256": "f318a0c17c38665e64b4d40b34dc57827ce47592e1162bb3a699d2f5b259145a"
-    },
-    {
-      "id": "oops-bow",
-      "label": "是我疏忽了",
-      "mood": "confused",
-      "emoji": "🙇",
-      "image_path": "stickers/0.3.7/oops-bow.png",
-      "width": 384,
-      "height": 384,
-      "sha256": "6d04fa0d89cfe481ae1c84a1766328567adc534382489b89fddfe682004b231e"
+      "sha256": "43f7032a5ce85481a5f0454905df33d2bcd9189ed832d745de8c21caec598445",
+      "image_path": "stickers/working-fix.png"
     },
     {
       "id": "resolve-rework",
       "label": "这次认真！",
       "mood": "working",
       "emoji": "🛠️",
-      "image_path": "stickers/0.3.7/resolve-rework.png",
+      "usage": "按反馈重新检查或重做，回应用户催促",
       "width": 384,
       "height": 384,
-      "sha256": "89480a88e81fe5da3e3edc9d7577c94c4688f3052c7b80fa62fa04797147b5b7"
+      "sha256": "a627c510a95d0b0bffc1304a6114ac563ac975416d19d2197672f20f0081daf1",
+      "image_path": "stickers/resolve-rework.png"
+    },
+    {
+      "id": "comfort-here",
+      "label": "我在呢",
+      "mood": "comfort",
+      "emoji": "🤍",
+      "usage": "关心和陪伴",
+      "width": 384,
+      "height": 384,
+      "sha256": "59a480755ef33c712429e2aa3a131a804602706be3aec314d80ec6c4a5c1eae5",
+      "image_path": "stickers/comfort-here.png"
+    },
+    {
+      "id": "working-code",
+      "label": "正在干活",
+      "mood": "working",
+      "emoji": "🛠️",
+      "usage": "正在编程和实现任务",
+      "width": 384,
+      "height": 384,
+      "sha256": "4e79c5b7d80c54ce27eeb63e6ee9332ae55d1938e097daea6dcd4d2fe2351176",
+      "image_path": "stickers/working-code.png"
+    },
+    {
+      "id": "confused-what",
+      "label": "嗯？",
+      "mood": "confused",
+      "emoji": "❓",
+      "usage": "提问和不确定",
+      "width": 384,
+      "height": 384,
+      "sha256": "2098997b0589268ac7813a3b04fef2f14610c7c52a927a3e28c6c002f35750dc",
+      "image_path": "stickers/confused-what.png"
+    },
+    {
+      "id": "confused-stuck",
+      "label": "有点卡住",
+      "mood": "confused",
+      "emoji": "😵‍💫",
+      "usage": "遇到困难或暂时卡住",
+      "width": 384,
+      "height": 384,
+      "sha256": "425852e420dc9fa6ec469e183a0c5bd0d6bebac1373049300722f61f734baab8",
+      "image_path": "stickers/confused-stuck.png"
+    },
+    {
+      "id": "done-pass",
+      "label": "检查通过",
+      "mood": "done",
+      "emoji": "🎉",
+      "usage": "已经验证或检查通过",
+      "width": 384,
+      "height": 384,
+      "sha256": "a8d7ec2a11b8e693ca0c198ce923fe83e34bfebb2e4d5a5249b8fc054fb9e35a",
+      "image_path": "stickers/done-pass.png"
+    },
+    {
+      "id": "greeting-peek",
+      "label": "来啦！",
+      "mood": "happy",
+      "emoji": "👋",
+      "usage": "用户打招呼、召唤助手或重新开始聊天",
+      "width": 384,
+      "height": 384,
+      "sha256": "b6f37deaa1c2e416749bf8efeaf5f6f1fbd8b68530068882036b5206d2785b95",
+      "image_path": "stickers/greeting-peek.png"
+    },
+    {
+      "id": "agreement-nod",
+      "label": "有道理",
+      "mood": "thinking",
+      "emoji": "🙂",
+      "usage": "听到有依据的建议或接受用户纠正",
+      "width": 384,
+      "height": 384,
+      "sha256": "60e6ee03ef4a492704348b3e7ea6a0cd1f2038bb972239427e2b039fa1776612",
+      "image_path": "stickers/agreement-nod.png"
+    },
+    {
+      "id": "curious-listen",
+      "label": "展开说说",
+      "mood": "thinking",
+      "emoji": "👂",
+      "usage": "需要用户补充想法、故事或细节",
+      "width": 384,
+      "height": 384,
+      "sha256": "8f1fdb92c1425cc9b4971773683630a1fbccb525fab86a4aa10fb20a4c36b21e",
+      "image_path": "stickers/curious-listen.png"
+    },
+    {
+      "id": "idea-light",
+      "label": "有办法了",
+      "mood": "thinking",
+      "emoji": "💡",
+      "usage": "找到可行方案或突然想到解决办法",
+      "width": 384,
+      "height": 384,
+      "sha256": "ba660f8ade7cb8cff7ff83a3f66d5a5be835597a3b11ceec4f20f463b1e579ec",
+      "image_path": "stickers/idea-light.png"
+    },
+    {
+      "id": "verify-sources",
+      "label": "先核实一下",
+      "mood": "working",
+      "emoji": "🧐",
+      "usage": "需要查证事实、来源或尚不确定的结论",
+      "width": 384,
+      "height": 384,
+      "sha256": "7a09c55cfff02c8fef9c5e8ccc4d47c078afb70ebd9be91b577e568b155c4c6e",
+      "image_path": "stickers/verify-sources.png"
+    },
+    {
+      "id": "reasoning-tangle",
+      "label": "让我捋捋",
+      "mood": "thinking",
+      "emoji": "🤔",
+      "usage": "梳理复杂需求、推理链或混乱信息",
+      "width": 384,
+      "height": 384,
+      "sha256": "cd56f6d949150579b293796bc816a5f7f6e777da62372471e3a024c51ffd5507",
+      "image_path": "stickers/reasoning-tangle.png"
+    },
+    {
+      "id": "dissent-stop",
+      "label": "我有不同看法",
+      "mood": "thinking",
+      "emoji": "🤚",
+      "usage": "有根据地表达不同意见、纠正错误假设",
+      "width": 384,
+      "height": 384,
+      "sha256": "9c93013daf085b0ae8905171303baf381324f49ea9aa7527f04a594f6f3e44d8",
+      "image_path": "stickers/dissent-stop.png"
+    },
+    {
+      "id": "risk-caution",
+      "label": "这里有个坑",
+      "mood": "working",
+      "emoji": "⚠️",
+      "usage": "提醒代码、方案或操作中值得留意的陷阱",
+      "width": 384,
+      "height": 384,
+      "sha256": "f3fbc4ce958cb7b51c02b7f82bed0fe883cfb5419840b1ca5ff09febc90f35d1",
+      "image_path": "stickers/risk-caution.png"
+    },
+    {
+      "id": "oops-bow",
+      "label": "是我疏忽了",
+      "mood": "confused",
+      "emoji": "🙇",
+      "usage": "确实犯错后认错，承接用户纠正",
+      "width": 384,
+      "height": 384,
+      "sha256": "cca0286309f03757c7201c03bdc285e706f1e66a225fdef2ea281de81c1d4cee",
+      "image_path": "stickers/oops-bow.png"
     },
     {
       "id": "playful-smirk",
       "label": "你很会嘛",
       "mood": "happy",
       "emoji": "😏",
-      "image_path": "stickers/0.3.7/playful-smirk.png",
+      "usage": "接玩笑、轻松调侃或回应巧妙的小主意",
       "width": 384,
       "height": 384,
-      "sha256": "faf8604a6f4d9ff7eaf67950bd529e9a55cea3d46781e47957f99869808e6740"
+      "sha256": "90e000fe99d1451416d6a501eb2acb611e8f12000300611773ecb18f87b6d047",
+      "image_path": "stickers/playful-smirk.png"
     },
     {
       "id": "praise-thumbs",
       "label": "给你点赞",
       "mood": "happy",
       "emoji": "👍",
-      "image_path": "stickers/0.3.7/praise-thumbs.png",
+      "usage": "认可用户的努力、创作或判断",
       "width": 384,
       "height": 384,
-      "sha256": "bc8b71333de35c39e4a0b929a96555a19e95bd99232c63da37c1559108b26179"
+      "sha256": "5536d693d0c92c9462a6e5d9f99047c18c22bb1a73bbab2056fc817dff03cbb4",
+      "image_path": "stickers/praise-thumbs.png"
     },
     {
       "id": "shy-blush",
       "label": "害羞了",
       "mood": "happy",
       "emoji": "😊",
-      "image_path": "stickers/0.3.7/shy-blush.png",
+      "usage": "回应友善的夸奖或关于角色的玩笑",
       "width": 384,
       "height": 384,
-      "sha256": "273cf9493be07620db1e3aaa209c7fe9d199e1e01465148466bb662e85c84938"
+      "sha256": "b006cbebd47c73df1011967e15977fdf9e5096e521badfd4fe78450ac1abdd91",
+      "image_path": "stickers/shy-blush.png"
     },
     {
       "id": "comfort-tea",
       "label": "慢慢来",
       "mood": "comfort",
       "emoji": "🍵",
-      "image_path": "stickers/0.3.7/comfort-tea.png",
+      "usage": "陪伴焦虑、疲惫或尚未完成事情的用户",
       "width": 384,
       "height": 384,
-      "sha256": "58672de255a2e1e14d565fdd25a6c6fd02ba6104c7a3170a7ebd0645f1d11063"
+      "sha256": "3dce4bfee0a376d403ebaf987646cde9d275d6b71480406c8aadd7a60aef394e",
+      "image_path": "stickers/comfort-tea.png"
     },
     {
       "id": "sad-teary",
       "label": "有点委屈",
       "mood": "comfort",
       "emoji": "🥺",
-      "image_path": "stickers/0.3.7/sad-teary.png",
+      "usage": "轻度难过、遗憾或轻松语境里的委屈",
       "width": 384,
       "height": 384,
-      "sha256": "4180bd30a28597c8929187576157581567a5ca80a00c44917d69392e2d44b97c"
+      "sha256": "363319a52df0eeb156a374fa29eafd934f7e6ae5c0fc636dc2d1e3f932530d7e",
+      "image_path": "stickers/sad-teary.png"
     },
     {
       "id": "surprised-shock",
       "label": "居然这样！",
       "mood": "confused",
       "emoji": "😲",
-      "image_path": "stickers/0.3.7/surprised-shock.png",
+      "usage": "遇到意外事实、结果或剧情反转",
       "width": 384,
       "height": 384,
-      "sha256": "de9b8b8dd8a54d1d57dbbc2097ab4be6e67071061c009d0ffd94db1795166d79"
+      "sha256": "62cd292c740028ec4d0f447faa5bc7846d4424fbd4b46edf1ebf36a6fadc0faa",
+      "image_path": "stickers/surprised-shock.png"
     },
     {
       "id": "sleepy-goodnight",
       "label": "晚安",
       "mood": "comfort",
       "emoji": "🌙",
-      "image_path": "stickers/0.3.7/sleepy-goodnight.png",
+      "usage": "睡前告别、温柔结束聊天",
       "width": 384,
       "height": 384,
-      "sha256": "bfbab0972a65a1f71b4fe699b234acca257aaa47f691b4fbbfe80e3cb2bbd721"
+      "sha256": "c40211ed97a41e2895cd466bfa299b8f3603c3faf25e27c3b6f9ceb297efcaea",
+      "image_path": "stickers/sleepy-goodnight.png"
     },
     {
       "id": "angry-puff",
@@ -307,10 +337,10 @@
       "mood": "angry",
       "emoji": "😤",
       "usage": "表达对事情的不满或气愤，回应不公和挫折；不朝用户发火、不用于嘲讽用户",
-      "image_path": "stickers/0.5.0/angry-puff.png",
       "width": 384,
       "height": 384,
-      "sha256": "b0ab722c0c1507c14d223eafc310a021344f38e4ec4c663c6caa867b13ecacd7"
+      "sha256": "315c909337cd88d52803f389b043c470bfdc5d773628aef55a9355507753d344",
+      "image_path": "stickers/angry-puff.png"
     },
     {
       "id": "sad-cry",
@@ -318,10 +348,10 @@
       "mood": "sad",
       "emoji": "😢",
       "usage": "明显伤心、难过和失落，适合温柔表达共情；区别于原有轻度委屈表情",
-      "image_path": "stickers/0.5.0/sad-cry.png",
       "width": 384,
       "height": 384,
-      "sha256": "3305ec57d0e4d8232b86650b5f0aab23813c0a635040b8c684bd924c2044596f"
+      "sha256": "f4db0c0a5ad61ec9b476920c3d6ac43fd87beb05c65f9c2f096b77e54265435d",
+      "image_path": "stickers/sad-cry.png"
     },
     {
       "id": "speechless-deadpan",
@@ -329,10 +359,10 @@
       "mood": "confused",
       "emoji": "😑",
       "usage": "对离谱结果或小插曲的轻度无语和吐槽；不用于严肃悲伤或脆弱求助",
-      "image_path": "stickers/0.5.0/speechless-deadpan.png",
       "width": 384,
       "height": 384,
-      "sha256": "4c485063aa2d382d2246e456c4d5f3c5f2a164ea8ae758742a654221df6af5a0"
+      "sha256": "4d5622cd663ea3e66e8373bf099f843c28e0b11943e9bfc0d35b6508732ec9ee",
+      "image_path": "stickers/speechless-deadpan.png"
     },
     {
       "id": "encourage-cheer",
@@ -340,10 +370,241 @@
       "mood": "comfort",
       "emoji": "💪",
       "usage": "给正在学习、创作或坚持目标的人打气；不当作任务已经完成或庆功表情",
-      "image_path": "stickers/0.5.0/encourage-cheer.png",
       "width": 384,
       "height": 384,
-      "sha256": "6fd7aa388e6ba355c6176e91297275be6d441e60905496c60ce8f56d937768f8"
+      "sha256": "b85a7698aae0a3378ca783120062935e35b9ccbd31517b99243dcbdd4d7a2ba8",
+      "image_path": "stickers/encourage-cheer.png"
+    },
+    {
+      "id": "playful-caught",
+      "label": "被发现了！",
+      "mood": "happy",
+      "emoji": "🫣",
+      "usage": "小心思被看穿时害羞地接梗。",
+      "width": 384,
+      "height": 384,
+      "sha256": "d0f5b5dde6bf2626129abd44160e39a349f25023dfb50544d693ce742071e114",
+      "image_path": "stickers/playful-caught.png"
+    },
+    {
+      "id": "playful-roar",
+      "label": "嗷呜！",
+      "mood": "happy",
+      "emoji": "🐲",
+      "usage": "被逗、被说没威严时，装凶卖萌。",
+      "width": 384,
+      "height": 384,
+      "sha256": "0b9695005641b8e318c57de738a098bc79f20b03e2420da19708831861f8d966",
+      "image_path": "stickers/playful-roar.png"
+    },
+    {
+      "id": "playful-floating",
+      "label": "我飘了～",
+      "mood": "happy",
+      "emoji": "😌",
+      "usage": "被夸后得意地自嘲。",
+      "width": 384,
+      "height": 384,
+      "sha256": "728fce15665397bc300d009a226266cd9f4a1114d08468bcc3e94113bc882ca7",
+      "image_path": "stickers/playful-floating.png"
+    },
+    {
+      "id": "thinking-overheat",
+      "label": "脑袋冒烟了",
+      "mood": "thinking",
+      "emoji": "🤯",
+      "usage": "信息量太大时轻松自嘲，避免用于严肃求助。",
+      "width": 384,
+      "height": 384,
+      "sha256": "40d445a18460ebbd08f448d9bae158c9880f9b975c239d32b4a2c6136a5c7be0",
+      "image_path": "stickers/thinking-overheat.png"
+    },
+    {
+      "id": "playful-popcorn",
+      "label": "吃瓜中",
+      "mood": "happy",
+      "emoji": "🍉",
+      "usage": "等朋友讲趣事或轻松围观，不用于严肃倾诉。",
+      "width": 384,
+      "height": 384,
+      "sha256": "ff92688c050adc7a7468f8a3a1ac9cd5ec6e19a1ef0fdfd1f02c40be3a608c7a",
+      "image_path": "stickers/playful-popcorn.png"
+    },
+    {
+      "id": "daily-meal",
+      "label": "开饭啦！",
+      "mood": "happy",
+      "emoji": "🍜",
+      "usage": "聊做饭、用餐、夜宵，或先去吃饭。",
+      "width": 384,
+      "height": 384,
+      "sha256": "49b298255c26d45a20c49c9363a8ada9159c406ac81a72f6bd5aab259e2f7b2f",
+      "image_path": "stickers/daily-meal.png"
+    },
+    {
+      "id": "happy-anticipate",
+      "label": "好期待！",
+      "mood": "happy",
+      "emoji": "🤩",
+      "usage": "等待开箱、预告或结果揭晓，尚未庆祝。",
+      "width": 384,
+      "height": 384,
+      "sha256": "bb2268621c60abf2337bdad35a3ef3bff23415b36cc1f3bd457b693c4fafdeed",
+      "image_path": "stickers/happy-anticipate.png"
+    },
+    {
+      "id": "relief-close-call",
+      "label": "好险…",
+      "mood": "comfort",
+      "emoji": "😮‍💨",
+      "usage": "危机已解除时松一口气，仍有风险时不用。",
+      "width": 384,
+      "height": 384,
+      "sha256": "83d3739cb21ad9d00e4ee5db2bb071adef3506bb8229eb284ac44d854349bc9f",
+      "image_path": "stickers/relief-close-call.png"
+    },
+    {
+      "id": "greeting-morning",
+      "label": "早呀！",
+      "mood": "happy",
+      "emoji": "🌤️",
+      "usage": "早晨问好或刚刚睡醒。",
+      "width": 384,
+      "height": 384,
+      "sha256": "3144706122fb8090043967fb3d5184326f1290810199189112b16aad1bbf912d",
+      "image_path": "stickers/greeting-morning.png"
+    },
+    {
+      "id": "thanks-gift",
+      "label": "谢谢你呀",
+      "mood": "happy",
+      "emoji": "💝",
+      "usage": "收到礼物、帮助或建议后真诚道谢。",
+      "width": 384,
+      "height": 384,
+      "sha256": "2850a52a9d63d9d11dfb058689acd995648b2d191f1bb583e3bccd02a8c173c4",
+      "image_path": "stickers/thanks-gift.png"
+    },
+    {
+      "id": "comfort-thanks",
+      "label": "辛苦啦",
+      "mood": "comfort",
+      "emoji": "🫶",
+      "usage": "认可对方的辛苦付出，安慰忙碌或加班的人。",
+      "width": 384,
+      "height": 384,
+      "sha256": "d7c26b739c25ac6303119646a173b6a2611bf1ac8856572819cac828eb3822d7",
+      "image_path": "stickers/comfort-thanks.png"
+    },
+    {
+      "id": "happy-laugh",
+      "label": "笑死我了",
+      "mood": "happy",
+      "emoji": "🤣",
+      "usage": "遇到好笑的段子或玩笑时大笑，不嘲笑对方。",
+      "width": 384,
+      "height": 384,
+      "sha256": "af1029d161c174c139e772eba3692276ee64de2215d1e0a453c51cdbad8c9d60",
+      "image_path": "stickers/happy-laugh.png"
+    },
+    {
+      "id": "happy-touched",
+      "label": "太感动了",
+      "mood": "happy",
+      "emoji": "🥹",
+      "usage": "被关心或善意打动，眼中有泪但心情温暖。",
+      "width": 384,
+      "height": 384,
+      "sha256": "94a112a4048dc47d382425186e9e64d7f730a58ecb385d8ea3d12be60d64ebb1",
+      "image_path": "stickers/happy-touched.png"
+    },
+    {
+      "id": "working-cause",
+      "label": "找到原因了！",
+      "mood": "working",
+      "emoji": "🔎",
+      "usage": "排查后确认根因，还未修复或验证。",
+      "width": 384,
+      "height": 384,
+      "sha256": "b671441681dd6ad2fe5fa99c441426045333cd57dbf11876f7ced29a7a2bb0a2",
+      "image_path": "stickers/working-cause.png"
+    },
+    {
+      "id": "working-test",
+      "label": "测试中",
+      "mood": "working",
+      "emoji": "🧪",
+      "usage": "正在运行测试或核对结果，暂未确认通过。",
+      "width": 384,
+      "height": 384,
+      "sha256": "60cc69a8d0fe47b578abb0d6e5ded6682975497996bafe7d136745b2b59ba79f",
+      "image_path": "stickers/working-test.png"
+    },
+    {
+      "id": "working-almost",
+      "label": "还差一点",
+      "mood": "working",
+      "emoji": "🧩",
+      "usage": "任务接近完成，还剩最后一个小步骤。",
+      "width": 384,
+      "height": 384,
+      "sha256": "8e77930a9077de028cc9517e16c4e838184d94a14893b97be2d40012399c55c9",
+      "image_path": "stickers/working-almost.png"
+    },
+    {
+      "id": "playful-no",
+      "label": "达咩！",
+      "mood": "happy",
+      "emoji": "🙅",
+      "usage": "轻松玩笑中表示拒绝，认真讨论时不用。",
+      "width": 384,
+      "height": 384,
+      "sha256": "beec718c8aca519b4599d55426f5dd08c5dbd2db094a7fee6f47c1a6b46d6fc9",
+      "image_path": "stickers/playful-no.png"
+    },
+    {
+      "id": "playful-run",
+      "label": "溜了溜了",
+      "mood": "happy",
+      "emoji": "💨",
+      "usage": "聊天轻快告别或玩笑收尾，不能代替未完成的任务。",
+      "width": 384,
+      "height": 384,
+      "sha256": "08ed72a5f2a4703a1ee25e9bca382e85310c8971ca5004fcc39c1bedd8734e5a",
+      "image_path": "stickers/playful-run.png"
+    },
+    {
+      "id": "curious-seated",
+      "label": "我坐好了",
+      "mood": "thinking",
+      "emoji": "🍿",
+      "usage": "等故事开始或准备看对方展示成果。",
+      "width": 384,
+      "height": 384,
+      "sha256": "a61dc72ee7341e42f3ed20d5f45be6c6d1abe9551135f47076520a310eca0813",
+      "image_path": "stickers/curious-seated.png"
+    },
+    {
+      "id": "shy-headpat",
+      "label": "摸摸头",
+      "mood": "happy",
+      "emoji": "☺️",
+      "usage": "对方明确做出摸头互动时，龙娘被摸头的反应。",
+      "width": 384,
+      "height": 384,
+      "sha256": "52c1a7e021afe63844bd118586b8ff94c6fc795f70743cf8f345511bff898d9e",
+      "image_path": "stickers/shy-headpat.png"
+    },
+    {
+      "id": "nervous-wait",
+      "label": "好紧张…",
+      "mood": "confused",
+      "emoji": "😰",
+      "usage": "等待面试、考试、比赛或重要消息时的忐忑。",
+      "width": 384,
+      "height": 384,
+      "sha256": "4e2793712ac3e63b015944eaf232b67190f9ccca81b9613d8f5658abaa4eae2d",
+      "image_path": "stickers/nervous-wait.png"
     }
   ]
 }
