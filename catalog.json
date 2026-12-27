@@ -1,5 +1,5 @@
 {
-  "artwork_version": "0.6.0",
+  "artwork_version": "0.6.3",
   "stickers": [
     {
       "id": "happy-heart",
@@ -20,7 +20,7 @@
       "usage": "接到明确任务，准备直接推进",
       "width": 384,
       "height": 384,
-      "sha256": "2c964380caf9ff2fe4df4b92f17aadacf0d98ad816dd9a500ba2059774b06b57",
+      "sha256": "56a58fd0b5c9ed26105223a68e7217f60f907a7e0cdcb88b90e41e2bc969da0e",
       "image_path": "stickers/acknowledge-salute.png"
     },
     {
@@ -75,7 +75,7 @@
       "usage": "分析思考问题",
       "width": 384,
       "height": 384,
-      "sha256": "e83d6bef9fa691999a1581501523eb94458c73987fada68912edccf0c3e98f51",
+      "sha256": "88a006a6058afee9369cb1fa84f2e78a56cd5481ea7f297c2b81caeea8cea751",
       "image_path": "stickers/thinking-look.png"
     },
     {
@@ -460,7 +460,7 @@
       "usage": "危机已解除时松一口气，仍有风险时不用。",
       "width": 384,
       "height": 384,
-      "sha256": "83d3739cb21ad9d00e4ee5db2bb071adef3506bb8229eb284ac44d854349bc9f",
+      "sha256": "cd7cce7433e4b711463de0075aa6d0b1e0996f196bc59ac193c3e781eb28dca7",
       "image_path": "stickers/relief-close-call.png"
     },
     {
@@ -504,7 +504,7 @@
       "usage": "遇到好笑的段子或玩笑时大笑，不嘲笑对方。",
       "width": 384,
       "height": 384,
-      "sha256": "af1029d161c174c139e772eba3692276ee64de2215d1e0a453c51cdbad8c9d60",
+      "sha256": "518cf914e69665a42679d1571b1a95226cee3e65ce2ba2ccb73455097736c90d",
       "image_path": "stickers/happy-laugh.png"
     },
     {
@@ -526,7 +526,7 @@
       "usage": "排查后确认根因，还未修复或验证。",
       "width": 384,
       "height": 384,
-      "sha256": "b671441681dd6ad2fe5fa99c441426045333cd57dbf11876f7ced29a7a2bb0a2",
+      "sha256": "fa4593363c45d00c4d1e3ae362b91688dbad76c75a4f3f7d6a4633655e45b28c",
       "image_path": "stickers/working-cause.png"
     },
     {
@@ -548,7 +548,7 @@
       "usage": "任务接近完成，还剩最后一个小步骤。",
       "width": 384,
       "height": 384,
-      "sha256": "8e77930a9077de028cc9517e16c4e838184d94a14893b97be2d40012399c55c9",
+      "sha256": "75a54daa8a0fb63e112198bd4159fad7a48c22f33272529ceb4f244aa10a4009",
       "image_path": "stickers/working-almost.png"
     },
     {
@@ -559,7 +559,7 @@
       "usage": "轻松玩笑中表示拒绝，认真讨论时不用。",
       "width": 384,
       "height": 384,
-      "sha256": "beec718c8aca519b4599d55426f5dd08c5dbd2db094a7fee6f47c1a6b46d6fc9",
+      "sha256": "1223cfc77bbff123a134c146162941a84396b917ff1b1ef3248866b0c35f8ddb",
       "image_path": "stickers/playful-no.png"
     },
     {
@@ -570,7 +570,7 @@
       "usage": "聊天轻快告别或玩笑收尾，不能代替未完成的任务。",
       "width": 384,
       "height": 384,
-      "sha256": "08ed72a5f2a4703a1ee25e9bca382e85310c8971ca5004fcc39c1bedd8734e5a",
+      "sha256": "2a545b86e6c6e76ee8f6f60b17b638d3fc5010eaf2ccc3b884473005b8f4a1f0",
       "image_path": "stickers/playful-run.png"
     },
     {
