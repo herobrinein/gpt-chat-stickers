@@ -1,5 +1,5 @@
 {
-  "artwork_version": "0.6.4",
+  "artwork_version": "0.6.5",
   "stickers": [
     {
       "id": "happy-heart",
@@ -570,7 +570,7 @@
       "usage": "聊天轻快告别或玩笑收尾，不能代替未完成的任务。",
       "width": 384,
       "height": 384,
-      "sha256": "2a545b86e6c6e76ee8f6f60b17b638d3fc5010eaf2ccc3b884473005b8f4a1f0",
+      "sha256": "a658d7cdeebd08a4761f383559cb27e7c010976984791c9a4fa60cab02c3e07f",
       "image_path": "stickers/playful-run.png"
     },
     {

@@ -10,7 +10,7 @@
 
 ## 浏览表情
 
-**0.6.4**　·　55 张透明 PNG　·　384 × 384　·　点击缩略图查看原图
+**0.6.5**　·　55 张透明 PNG　·　384 × 384　·　点击缩略图查看原图
 
 [全部 PNG](stickers/) · [表情目录](catalog.json) · [校验清单](SHA256SUMS) · [图片服务状态](https://chat-memes-images.herobrinechnishere.workers.dev/health)
 
