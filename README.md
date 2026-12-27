@@ -1,10 +1,17 @@
-# 随聊表情 · GPT 龙娘
+<div align="center">
+  <h1>GPT娘随聊表情 · 图库</h1>
+  <p>这里存放 GPT 龙娘的透明表情图，记录每张图的 ID、配字和校验值。<br>ChatGPT 图片服务和 Codex 离线包共用这套图库。</p>
+  <p>
+    <a href="https://github.com/herobrinein/GPT-memes"><img src="https://img.shields.io/badge/GPT_memes-%E6%9F%A5%E7%9C%8B%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-8253B6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=443462" width="336" alt="前往 GPT memes 查看安装与使用指南"></a>
+  </p>
+  <p><a href="https://github.com/herobrinein/GPT-memes#chatgpt"><strong>ChatGPT 接入（无需下载）</strong></a>　·　<a href="https://github.com/herobrinein/GPT-memes#codex"><strong>Codex 离线安装</strong></a></p>
+</div>
 
-**0.6.4**　·　55 张透明 PNG　·　384 × 384
+## 浏览表情
 
-本版补修了「我在呢」等 9 张表情的发饰中孔，按各自发色调整发丝与投影。原有 ID 和配字保持不变。点击下方缩略图可打开对应 PNG。
+**0.6.4**　·　55 张透明 PNG　·　384 × 384　·　点击缩略图查看原图
 
-[浏览统一图库](stickers/) · [表情目录](catalog.json) · [校验清单](SHA256SUMS) · [图片服务状态](https://chat-memes-images.herobrinechnishere.workers.dev/health)
+[全部 PNG](stickers/) · [表情目录](catalog.json) · [校验清单](SHA256SUMS) · [图片服务状态](https://chat-memes-images.herobrinechnishere.workers.dev/health)
 
 ## 新增 21 张
 
@@ -96,11 +103,10 @@
 </table>
 
 
-## 使用与维护
+## 图库维护
 
 - 每张图的固定路径为 `stickers/<id>.png`。用目录的 `image_path` 定位文件，按 `sha256` 校验。历史版本通过 Git 提交记录查看。
-- ChatGPT 使用已连接的[随聊表情图片服务](https://chat-memes-images.herobrinechnishere.workers.dev/mcp)。图片工具只接收表情 ID，在线数量以服务状态和工具目录为准。更新后在 ChatGPT 中刷新工具，原有服务地址和无认证设置保持不变。
-- 添加图片时，在维护包登记新 ID、用途和关键词，导出透明 PNG，同步目录和校验文件。提交后将图片服务固定到已验证的提交，再构建和部署。
+- 新增或替换表情时，请同步更新目录和校验清单。图片服务使用固定的 Git 提交，更新方法见[双仓库维护指南](https://github.com/herobrinein/GPT-memes/blob/main/docs/maintenance.md)。
 - 下载项目后，在仓库根目录执行 `shasum -a 256 -c SHA256SUMS` 可检查本版所有图片。
 
 本项目为同人表情图库，与官方产品无隶属关系。
