@@ -1,5 +1,6 @@
 <div align="center">
   <h1>GPT娘随聊表情 · 图库</h1>
+  <p>GPT 龙娘形象出处 · <a href="https://space.bilibili.com/4168597"><strong>ZipZipPipe 老师</strong>（B 站）</a></p>
   <p>这里存放 GPT 龙娘的透明表情图，记录每张图的 ID、配字和校验值。<br>ChatGPT 图片服务和 Codex 离线包共用这套图库。</p>
   <p>
     <a href="https://github.com/herobrinein/GPT-memes"><img src="https://img.shields.io/badge/GPT_memes-%E6%9F%A5%E7%9C%8B%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-8253B6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=443462" width="336" alt="前往 GPT memes 查看安装与使用指南"></a>
