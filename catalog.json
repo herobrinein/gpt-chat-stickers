@@ -1,5 +1,5 @@
 {
-  "artwork_version": "0.6.3",
+  "artwork_version": "0.6.4",
   "stickers": [
     {
       "id": "happy-heart",
@@ -9,7 +9,7 @@
       "usage": "感谢和亲切表达",
       "width": 384,
       "height": 384,
-      "sha256": "70e7f373fa28eecb4f7d937ce076cb50c36cb87617b2636d7816f07fe9f3bd3b",
+      "sha256": "ce5dd18dd9db3fcff6f39988df875ef9a3827a3b05cffc933dde01bc8e0c791f",
       "image_path": "stickers/happy-heart.png"
     },
     {
@@ -86,7 +86,7 @@
       "usage": "排错和调查问题",
       "width": 384,
       "height": 384,
-      "sha256": "43f7032a5ce85481a5f0454905df33d2bcd9189ed832d745de8c21caec598445",
+      "sha256": "6143b7b54a959d76b74bbdcf260c0c6843a9ec7ce51a9b13de015ed630c40a55",
       "image_path": "stickers/working-fix.png"
     },
     {
@@ -108,7 +108,7 @@
       "usage": "关心和陪伴",
       "width": 384,
       "height": 384,
-      "sha256": "59a480755ef33c712429e2aa3a131a804602706be3aec314d80ec6c4a5c1eae5",
+      "sha256": "4b8f73c1555880136b99bba73251dad6bef3c6053bf32b040263e54c8210c29e",
       "image_path": "stickers/comfort-here.png"
     },
     {
@@ -130,7 +130,7 @@
       "usage": "提问和不确定",
       "width": 384,
       "height": 384,
-      "sha256": "2098997b0589268ac7813a3b04fef2f14610c7c52a927a3e28c6c002f35750dc",
+      "sha256": "c2984f0c6951b16d47bbb68cf761ac6bcddbe47e92aa658f2d7e3a4b7e0071f1",
       "image_path": "stickers/confused-what.png"
     },
     {
@@ -262,7 +262,7 @@
       "usage": "接玩笑、轻松调侃或回应巧妙的小主意",
       "width": 384,
       "height": 384,
-      "sha256": "90e000fe99d1451416d6a501eb2acb611e8f12000300611773ecb18f87b6d047",
+      "sha256": "768a7f0f4f1ad4b7f5bfbc838989af883b0fe3cd62dac18c04d0d70534a3b48b",
       "image_path": "stickers/playful-smirk.png"
     },
     {
@@ -328,7 +328,7 @@
       "usage": "睡前告别、温柔结束聊天",
       "width": 384,
       "height": 384,
-      "sha256": "c40211ed97a41e2895cd466bfa299b8f3603c3faf25e27c3b6f9ceb297efcaea",
+      "sha256": "39f6da2bb054c51f00f87d28c3ce2dc38db5e5e979aa76f97d533e8cb42623d6",
       "image_path": "stickers/sleepy-goodnight.png"
     },
     {
@@ -339,7 +339,7 @@
       "usage": "表达对事情的不满或气愤，回应不公和挫折；不朝用户发火、不用于嘲讽用户",
       "width": 384,
       "height": 384,
-      "sha256": "315c909337cd88d52803f389b043c470bfdc5d773628aef55a9355507753d344",
+      "sha256": "272b00adbbb3fb8bde78e34c45c5ffe0863f4f5c9775c9b20a91df498fd1d1dd",
       "image_path": "stickers/angry-puff.png"
     },
     {
@@ -383,7 +383,7 @@
       "usage": "小心思被看穿时害羞地接梗。",
       "width": 384,
       "height": 384,
-      "sha256": "d0f5b5dde6bf2626129abd44160e39a349f25023dfb50544d693ce742071e114",
+      "sha256": "212e5942a23412b131b1cee31e81a1130f8a5882cf527afcf4859502286b9cbf",
       "image_path": "stickers/playful-caught.png"
     },
     {
@@ -416,7 +416,7 @@
       "usage": "信息量太大时轻松自嘲，避免用于严肃求助。",
       "width": 384,
       "height": 384,
-      "sha256": "40d445a18460ebbd08f448d9bae158c9880f9b975c239d32b4a2c6136a5c7be0",
+      "sha256": "e1a849f86b603c9c85d1a8f2e0f232e770740858ada8b3506feaf2b524e2724c",
       "image_path": "stickers/thinking-overheat.png"
     },
     {

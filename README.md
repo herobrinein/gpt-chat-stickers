@@ -1,8 +1,8 @@
 # 随聊表情 · GPT 龙娘
 
-**0.6.3**　·　55 张透明 PNG　·　384 × 384
+**0.6.4**　·　55 张透明 PNG　·　384 × 384
 
-本版修正了 8 张表情的发饰中孔，原有 ID 与配字保持不变。点击下方缩略图可打开对应 PNG。
+本版补修了「我在呢」等 9 张表情的发饰中孔，按各自发色调整发丝与投影。原有 ID 和配字保持不变。点击下方缩略图可打开对应 PNG。
 
 [浏览统一图库](stickers/) · [表情目录](catalog.json) · [校验清单](SHA256SUMS) · [图片服务状态](https://chat-memes-images.herobrinechnishere.workers.dev/health)
 
